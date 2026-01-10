@@ -1,0 +1,139 @@
+* {
+    padding: 0px;
+    margin: 0px;
+    box-sizing: border-box;
+}
+
+body {
+    width: 100vw;
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    background-color: #263f78;
+}
+
+.grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    grid-row: repeat(3 , 1fr);
+    place-items: center;
+    width: clamp(500px , 80vw, 2100px);
+    height: 60vh;
+    margin: auto;
+    font-family: "Roboto";
+}
+
+.game-name {
+    grid-column: span 2;
+    font-size: clamp(36px, 5vw , 52px);
+    color: rgb(38, 230, 166);
+}
+
+.start {
+    grid-column: span 2;
+}
+
+[class^="player"] {
+    display: flex;
+    column-gap: 20px;
+    font-size: clamp(36px, 5vw , 52px);
+    background-color: bisque;
+    padding: 20px;
+    border-radius: clamp(5px , 5vw, 20px);
+    box-shadow: 2px 2px 5px 0px;
+}
+
+
+.grid input {
+    width: clamp(104px , 10vw, 208px);
+    height: clamp(20px , 5vh, 32px);
+    padding: 10%;
+    border-radius: clamp(5px , 5vw, 20px);
+    border: none;
+    box-shadow: 2px 2px 5px 0px;
+}
+
+.grid .start {
+    text-decoration: none;
+    background-color: rgb(251, 143, 34);
+    padding: 20px;
+    font-size: clamp(24px, 5vw , 36px);
+    width: clamp(104px , 15vw, 208px);
+    border-radius: clamp(5px , 5vw, 20px);
+    color: white;
+    box-shadow: 2px 2px 5px 0px;
+    cursor: pointer;
+}
+
+.grid form {
+    grid-column: span 2;
+    width: 100%;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    justify-items: center;
+    gap: clamp(20px , 5vh, 40px);
+}
+
+.game-con {
+    width: 100%;
+    height: 100%;
+    display: none;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+}
+
+.board {
+    display: grid;
+    grid-template: repeat(3, 1fr) / repeat(3, 1fr);
+    border: 2px solid black;
+    width: 25%;
+    aspect-ratio: 1/1;
+}
+
+.box {
+    border: 2px solid black;
+    background-color: #fff;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: clamp(24px, 7vw , 74px);
+    font-family: "Roboto";
+}
+
+.game-con .text {
+    position: absolute;
+    top: 10vh;
+    font-size: clamp(24px, 5vw , 36px);
+    font-family: "Roboto";
+    background-color:bisque;
+    padding: clamp(2px, 1vw , 36px);
+    border-radius: clamp(5px , 5vw, 20px);
+    box-shadow: 2px 2px 5px 0px;
+}
+
+.new-game {
+    position: absolute;
+    bottom: 10vh;
+    font-size: clamp(24px, 5vw , 36px);
+    font-family: "Roboto";
+    background-color:rgb(81, 228, 59);
+    padding: clamp(2px, 1vw , 36px);
+    border-radius: clamp(5px , 5vw, 20px);
+    box-shadow: 2px 2px 5px 0px;
+}
+
+.game-con a {
+    position: absolute;
+    bottom: 10vh;
+    right: 30vw;
+    font-size: clamp(24px, 5vw , 36px);
+    font-family: "Roboto";
+    background-color:rgb(255, 255, 255);
+    padding: clamp(2px, 1vw , 36px);
+    border-radius: clamp(5px , 5vw, 20px);
+    box-shadow: 2px 2px 5px 0px;
+    text-decoration: none;
+    color: black;
+}
